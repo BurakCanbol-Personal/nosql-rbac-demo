@@ -1,0 +1,32 @@
+[
+  {
+    "id": "u1",
+    "name": "Burak",
+    "role": "admin",
+    "department": "IT"
+  },
+  {
+    "id": "u2",
+    "name": "Bade",
+    "role": "department_manager",
+    "department": "HR"
+  },
+  {
+    "id": "u3",
+    "name": "Doruk",
+    "role": "editor",
+    "department": "HR"
+  },
+  {
+    "id": "u4",
+    "name": "Arda",
+    "role": "viewer",
+    "department": "HR"
+  },
+  {
+  "id": "u5",
+  "name": "Tuna",
+  "role": "viewer",
+  "department": "IT"
+  }
+]

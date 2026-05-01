@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>NoSQL RBAC Demo</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="page">
+        <header>
+            <h1>RBAC Document System</h1>
+            <p>Test how different users can read or edit department documents.</p>
+        </header>
+
+        <section class="controls">
+            <div>
+                <label>Select User</label>
+                <select id="userSelect">
+                   <option value="u1">Burak (u1)</option>
+                    <option value="u2">Bade (u2)</option>
+                    <option value="u3">Doruk (u3)</option>
+                    <option value="u4">Arda (u4)</option>
+                    <option value="u5">Tuna (u5)</option>
+                </select>
+            </div>
+
+            <div>
+                <label>Select Document</label>
+                <select id="documentSelect">
+                    <option value="1">HR Policy</option>
+                    <option value="2">IT Infrastructure Plan</option>
+                    <option value="3">HR Hiring Plan</option>
+                </select>
+            </div>
+
+            <button onclick="loadDocument()">Load Document</button>
+        </section>
+
+        <section class="grid">
+            <div class="card">
+                <h2>Document Output</h2>
+                <pre id="documents">Select a user and document, then click Load Document.</pre>
+            </div>
+
+            <div class="card">
+                <h2>Edit Content</h2>
+                <textarea id="contentInput" placeholder="Loaded document content will appear here..."></textarea>
+                <button onclick="updateDocument()">Update Document</button>
+            </div>
+        </section>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>

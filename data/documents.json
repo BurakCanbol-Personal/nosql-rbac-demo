@@ -1,0 +1,35 @@
+[
+    {
+        "id": 1,
+        "title": "HR Policy",
+        "department": "HR",
+        "content": "Updated HR policy content 1 by ui",
+        "owner_id": "u2",
+        "editors": [
+            "u3"
+        ],
+        "viewers": [
+            "u4"
+        ]
+    },
+    {
+        "id": 2,
+        "title": "IT Infrastructure Plan",
+        "department": "IT",
+        "content": "Internal IT infrastructure planning document",
+        "owner_id": "u1",
+        "editors": [],
+        "viewers": []
+    },
+    {
+        "id": 3,
+        "title": "HR Hiring Plan",
+        "department": "HR",
+        "content": "Hiring plans for the HR department",
+        "owner_id": "u2",
+        "editors": [],
+        "viewers": [
+            "u4"
+        ]
+    }
+]
